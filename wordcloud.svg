@@ -7,253 +7,253 @@
 <text transform="translate(360,909) rotate(-90)" font-size="138" style="fill:rgb(252,209,96)">python</text>
 <text transform="translate(374,1606)" font-size="133" style="fill:rgb(229,116,54)">pentesting</text>
 <text transform="translate(373,1502)" font-size="131" style="fill:rgb(232,217,50)">redteam</text>
-<text transform="translate(710,1318)" font-size="117" style="fill:rgb(223,81,242)">security-tools</text>
-<text transform="translate(1307,513)" font-size="117" style="fill:rgb(124,249,31)">hacking</text>
-<text transform="translate(459,1773)" font-size="113" style="fill:rgb(235,73,184)">cybersecurity</text>
-<text transform="translate(305,1487) rotate(-90)" font-size="107" style="fill:rgb(79,239,117)">linux</text>
-<text transform="translate(1221,1512)" font-size="105" style="fill:rgb(112,250,161)">red-team</text>
-<text transform="translate(552,932) rotate(-90)" font-size="104" style="fill:rgb(135,196,239)">powershell</text>
-<text transform="translate(1368,1411)" font-size="103" style="fill:rgb(159,252,91)">golang</text>
-<text transform="translate(513,257)" font-size="96" style="fill:rgb(94,42,245)">malware</text>
-<text transform="translate(678,828)" font-size="94" style="fill:rgb(167,252,115)">penetration-testing</text>
-<text transform="translate(1858,1085) rotate(-90)" font-size="93" style="fill:rgb(103,241,211)">docker</text>
-<text transform="translate(1321,734)" font-size="91" style="fill:rgb(99,248,144)">infosec</text>
-<text transform="translate(954,737) rotate(-90)" font-size="85" style="fill:rgb(220,104,237)">pentest</text>
-<text transform="translate(495,1276)" font-size="84" style="fill:rgb(238,89,197)">rust</text>
-<text transform="translate(1485,1806)" font-size="83" style="fill:rgb(216,65,237)">go</text>
-<text transform="translate(389,1182)" font-size="76" style="fill:rgb(235,48,60)">malware-analysis</text>
-<text transform="translate(1946,1271) rotate(-90)" font-size="75" style="fill:rgb(199,247,126)">cli</text>
-<text transform="translate(687,1852)" font-size="74" style="fill:rgb(242,104,202)">cobalt-strike</text>
-<text transform="translate(1181,1207)" font-size="72" style="fill:rgb(206,71,235)">bugbounty</text>
-<text transform="translate(1774,1211) rotate(-90)" font-size="71" style="fill:rgb(112,177,244)">osint</text>
-<text transform="translate(203,1415) rotate(-90)" font-size="71" style="fill:rgb(111,47,254)">reverse-engineering</text>
-<text transform="translate(1222,1583)" font-size="70" style="fill:rgb(105,179,252)">python3</text>
-<text transform="translate(585,907)" font-size="69" style="fill:rgb(244,205,117)">threat-hunting</text>
-<text transform="translate(1242,550) rotate(-90)" font-size="68" style="fill:rgb(243,142,97)">redteaming</text>
-<text transform="translate(1309,685) rotate(-90)" font-size="68" style="fill:rgb(172,237,130)">redteam-tools</text>
-<text transform="translate(997,1919)" font-size="66" style="fill:rgb(250,120,219)">shellcode</text>
-<text transform="translate(838,767) rotate(-90)" font-size="66" style="fill:rgb(201,76,233)">kubernetes</text>
-<text transform="translate(442,1369)" font-size="65" style="fill:rgb(242,140,127)">csharp</text>
-<text transform="translate(1787,734)" font-size="64" style="fill:rgb(97,157,235)">ai</text>
-<text transform="translate(370,1710) rotate(-90)" font-size="63" style="fill:rgb(215,98,246)">offensive-security</text>
-<text transform="translate(714,1402)" font-size="63" style="fill:rgb(253,177,43)">active-directory</text>
-<text transform="translate(685,669)" font-size="63" style="fill:rgb(97,156,244)">c2</text>
-<text transform="translate(1582,655)" font-size="62" style="fill:rgb(252,176,118)">terminal</text>
-<text transform="translate(771,1932)" font-size="61" style="fill:rgb(163,243,61)">devops</text>
-<text transform="translate(696,1237)" font-size="61" style="fill:rgb(234,128,96)">dfir</text>
-<text transform="translate(131,1200) rotate(-90)" font-size="60" style="fill:rgb(52,134,240)">self-hosted</text>
-<text transform="translate(609,331)" font-size="59" style="fill:rgb(87,179,246)">red-teaming</text>
-<text transform="translate(440,792) rotate(-90)" font-size="58" style="fill:rgb(246,249,108)">enumeration</text>
-<text transform="translate(1545,588)" font-size="58" style="fill:rgb(249,132,215)">dotnet</text>
-<text transform="translate(1845,1515) rotate(-90)" font-size="58" style="fill:rgb(88,198,237)">pentest-tool</text>
-<text transform="translate(661,680) rotate(-90)" font-size="57" style="fill:rgb(238,142,101)">evasion</text>
-<text transform="translate(417,1674)" font-size="57" style="fill:rgb(236,212,116)">hacking-tool</text>
-<text transform="translate(1468,1734)" font-size="57" style="fill:rgb(238,176,129)">shell</text>
-<text transform="translate(1392,880)" font-size="56" style="fill:rgb(244,222,85)">open-source</text>
-<text transform="translate(1440,1686)" font-size="56" style="fill:rgb(243,95,178)">llm</text>
-<text transform="translate(860,1680)" font-size="56" style="fill:rgb(68,192,231)">mitre-attack</text>
-<text transform="translate(1428,945)" font-size="56" style="fill:rgb(70,251,215)">automation</text>
-<text transform="translate(1245,1638)" font-size="56" style="fill:rgb(240,144,140)">malware-research</text>
-<text transform="translate(1458,426) rotate(-90)" font-size="56" style="fill:rgb(123,238,225)">scanner</text>
-<text transform="translate(811,144)" font-size="55" style="fill:rgb(241,216,84)">macos</text>
-<text transform="translate(599,853) rotate(-90)" font-size="55" style="fill:rgb(185,238,130)">incident-response</text>
-<text transform="translate(897,1992)" font-size="55" style="fill:rgb(101,187,245)">awesome</text>
-<text transform="translate(672,190)" font-size="55" style="fill:rgb(252,137,122)">monitoring</text>
-<text transform="translate(1170,679) rotate(-90)" font-size="54" style="fill:rgb(251,189,77)">threat-intelligence</text>
-<text transform="translate(1539,1545)" font-size="54" style="fill:rgb(237,43,58)">azure</text>
-<text transform="translate(260,1120) rotate(-90)" font-size="54" style="fill:rgb(101,232,249)">awesome-list</text>
-<text transform="translate(929,1460)" font-size="54" style="fill:rgb(93,159,236)">blueteam</text>
-<text transform="translate(1372,433) rotate(-90)" font-size="53" style="fill:rgb(240,245,94)">containers</text>
-<text transform="translate(738,574) rotate(-90)" font-size="53" style="fill:rgb(240,45,184)">aws</text>
-<text transform="translate(1669,1153) rotate(-90)" font-size="53" style="fill:rgb(138,197,239)">cpp</text>
-<text transform="translate(1952,1097) rotate(-90)" font-size="53" style="fill:rgb(251,157,36)">obfuscation</text>
-<text transform="translate(1336,643)" font-size="52" style="fill:rgb(129,241,212)">network</text>
-<text transform="translate(572,941)" font-size="41" style="fill:rgb(88,43,245)">post-exploitation</text>
-<text transform="translate(1898,1127) rotate(-90)" font-size="41" style="fill:rgb(170,134,241)">javascript</text>
-<text transform="translate(872,753) rotate(-90)" font-size="41" style="fill:rgb(233,74,187)">reconnaissance</text>
-<text transform="translate(639,373)" font-size="40" style="fill:rgb(209,63,248)">command-line</text>
-<text transform="translate(307,1085) rotate(-90)" font-size="40" style="fill:rgb(245,129,97)">cloud</text>
-<text transform="translate(1718,1314) rotate(-90)" font-size="40" style="fill:rgb(235,105,66)">bash</text>
-<text transform="translate(488,876) rotate(-90)" font-size="39" style="fill:rgb(126,243,176)">cobaltstrike</text>
-<text transform="translate(1503,404)" font-size="38" style="fill:rgb(239,189,96)">edr-evasion</text>
-<text transform="translate(1068,1954)" font-size="38" style="fill:rgb(223,102,246)">terraform</text>
-<text transform="translate(305,1634) rotate(-90)" font-size="38" style="fill:rgb(212,127,242)">exploit</text>
-<text transform="translate(887,92)" font-size="38" style="fill:rgb(235,129,60)">nmap</text>
-<text transform="translate(387,1289)" font-size="38" style="fill:rgb(245,239,55)">ssh</text>
-<text transform="translate(1877,1373) rotate(-90)" font-size="38" style="fill:rgb(152,252,53)">windows-10</text>
-<text transform="translate(1322,895)" font-size="38" style="fill:rgb(238,85,100)">dns</text>
-<text transform="translate(1776,1520) rotate(-90)" font-size="37" style="fill:rgb(254,39,47)">security-audit</text>
-<text transform="translate(1537,1583)" font-size="36" style="fill:rgb(242,201,94)">ai-agents</text>
-<text transform="translate(1428,1884) rotate(-90)" font-size="36" style="fill:rgb(249,127,138)">typescript</text>
-<text transform="translate(1405,420) rotate(-90)" font-size="36" style="fill:rgb(247,205,118)">vulnerability</text>
-<text transform="translate(158,1321) rotate(-90)" font-size="36" style="fill:rgb(237,170,47)">recon</text>
-<text transform="translate(1117,1146)" font-size="35" style="fill:rgb(235,82,66)">exploitation</text>
-<text transform="translate(442,1421) rotate(-90)" font-size="35" style="fill:rgb(252,135,85)">bof</text>
-<text transform="translate(809,1345)" font-size="32" style="fill:rgb(175,132,242)">privilege-escalation</text>
-<text transform="translate(719,1130) rotate(-90)" font-size="31" style="fill:rgb(252,221,110)">framework</text>
-<text transform="translate(923,1490)" font-size="31" style="fill:rgb(251,123,133)">pentesting-tools</text>
-<text transform="translate(501,1834)" font-size="31" style="fill:rgb(116,251,238)">phishing</text>
-<text transform="translate(1980,1008) rotate(-90)" font-size="31" style="fill:rgb(186,242,109)">c</text>
-<text transform="translate(1195,1039) rotate(-90)" font-size="31" style="fill:rgb(250,69,52)">ansible</text>
-<text transform="translate(393,1208)" font-size="31" style="fill:rgb(111,234,252)">static-analysis</text>
-<text transform="translate(1471,259)" font-size="30" style="fill:rgb(237,202,62)">privacy</text>
-<text transform="translate(566,1877)" font-size="30" style="fill:rgb(245,144,62)">malware-development</text>
-<text transform="translate(1174,123)" font-size="30" style="fill:rgb(123,243,228)">markdown</text>
-<text transform="translate(1497,329)" font-size="30" style="fill:rgb(241,137,147)">devsecops</text>
-<text transform="translate(1461,219)" font-size="30" style="fill:rgb(186,241,100)">siem</text>
-<text transform="translate(384,571) rotate(-90)" font-size="30" style="fill:rgb(140,240,172)">cross-platform</text>
-<text transform="translate(618,768)" font-size="30" style="fill:rgb(95,45,239)">detection</text>
-<text transform="translate(1219,622) rotate(-90)" font-size="30" style="fill:rgb(86,151,248)">tool</text>
-<text transform="translate(888,1227)" font-size="30" style="fill:rgb(240,60,170)">networking</text>
-<text transform="translate(1627,1299) rotate(-90)" font-size="29" style="fill:rgb(238,96,248)">forensics</text>
-<text transform="translate(1335,553)" font-size="29" style="fill:rgb(237,136,73)">av-evasion</text>
-<text transform="translate(1976,1183) rotate(-90)" font-size="29" style="fill:rgb(105,246,216)">backdoor</text>
-<text transform="translate(431,280)" font-size="27" style="fill:rgb(249,237,126)">vulnerability-scanners</text>
-<text transform="translate(1777,824) rotate(-90)" font-size="27" style="fill:rgb(243,189,67)">bypass</text>
-<text transform="translate(524,1310)" font-size="26" style="fill:rgb(249,52,61)">mcp</text>
-<text transform="translate(467,574) rotate(-90)" font-size="26" style="fill:rgb(143,85,242)">reverse-shell</text>
-<text transform="translate(1190,1635) rotate(-90)" font-size="26" style="fill:rgb(254,242,107)">proxy</text>
-<text transform="translate(1195,1239)" font-size="25" style="fill:rgb(241,47,192)">bug-bounty</text>
-<text transform="translate(1128,593) rotate(-90)" font-size="25" style="fill:rgb(223,36,253)">yara</text>
-<text transform="translate(1492,679)" font-size="25" style="fill:rgb(234,227,69)">beacon</text>
-<text transform="translate(1076,851)" font-size="25" style="fill:rgb(248,132,144)">security-automation</text>
-<text transform="translate(1317,754)" font-size="25" style="fill:rgb(247,163,123)">firewall</text>
-<text transform="translate(1666,363)" font-size="25" style="fill:rgb(238,92,182)">web</text>
-<text transform="translate(1304,1696)" font-size="25" style="fill:rgb(236,118,252)">rdp</text>
-<text transform="translate(386,1703)" font-size="25" style="fill:rgb(249,131,52)">windows-11</text>
-<text transform="translate(1382,1886) rotate(-90)" font-size="25" style="fill:rgb(233,51,172)">security-scanner</text>
-<text transform="translate(272,413)" font-size="25" style="fill:rgb(248,157,113)">edr</text>
-<text transform="translate(676,824) rotate(-90)" font-size="25" style="fill:rgb(124,185,253)">api</text>
-<text transform="translate(678,1523)" font-size="25" style="fill:rgb(174,126,245)">attack</text>
-<text transform="translate(934,1702)" font-size="25" style="fill:rgb(45,151,251)">vulnerabilities</text>
-<text transform="translate(779,637) rotate(-90)" font-size="24" style="fill:rgb(59,225,245)">developer-tools</text>
-<text transform="translate(682,743) rotate(-90)" font-size="24" style="fill:rgb(64,153,240)">penetration-testing-tools</text>
-<text transform="translate(976,1628)" font-size="24" style="fill:rgb(237,70,190)">agents</text>
-<text transform="translate(1229,949) rotate(-90)" font-size="24" style="fill:rgb(57,166,238)">agent</text>
-<text transform="translate(1066,1515)" font-size="24" style="fill:rgb(238,184,48)">password</text>
-<text transform="translate(410,1094) rotate(-90)" font-size="24" style="fill:rgb(36,145,250)">cheatsheet</text>
-<text transform="translate(873,1039) rotate(-90)" font-size="24" style="fill:rgb(91,248,237)">nodejs</text>
-<text transform="translate(1126,731)" font-size="24" style="fill:rgb(103,44,236)">microsoft</text>
-<text transform="translate(1534,302)" font-size="24" style="fill:rgb(132,245,236)">dll</text>
-<text transform="translate(178,1478)" font-size="24" style="fill:rgb(253,108,196)">ctf</text>
-<text transform="translate(724,715)" font-size="24" style="fill:rgb(92,218,232)">oscp</text>
-<text transform="translate(1211,1435)" font-size="24" style="fill:rgb(112,249,163)">syscalls</text>
-<text transform="translate(1611,612)" font-size="24" style="fill:rgb(133,216,247)">payload</text>
-<text transform="translate(454,1395)" font-size="24" style="fill:rgb(111,236,218)">purpleteam</text>
-<text transform="translate(363,653)" font-size="23" style="fill:rgb(94,233,198)">tui</text>
-<text transform="translate(1468,355)" font-size="23" style="fill:rgb(87,239,208)">kali-linux</text>
-<text transform="translate(1884,866) rotate(-90)" font-size="23" style="fill:rgb(132,245,220)">metasploit</text>
-<text transform="translate(700,1700)" font-size="23" style="fill:rgb(236,158,120)">network-security</text>
-<text transform="translate(1274,1349)" font-size="23" style="fill:rgb(33,253,92)">red-team-tools</text>
-<text transform="translate(410,318)" font-size="23" style="fill:rgb(241,142,135)">owasp</text>
-<text transform="translate(897,1795)" font-size="23" style="fill:rgb(241,68,63)">malware-detection</text>
-<text transform="translate(697,850)" font-size="23" style="fill:rgb(247,122,55)">command-and-control</text>
-<text transform="translate(1014,948)" font-size="23" style="fill:rgb(92,249,132)">kvm</text>
-<text transform="translate(1095,1071)" font-size="23" style="fill:rgb(236,130,60)">antivirus</text>
-<text transform="translate(302,943)" font-size="23" style="fill:rgb(105,65,247)">powershell-module</text>
-<text transform="translate(1732,434)" font-size="23" style="fill:rgb(116,236,213)">git</text>
-<text transform="translate(652,1422)" font-size="23" style="fill:rgb(247,58,169)">information-security</text>
-<text transform="translate(979,690) rotate(-90)" font-size="23" style="fill:rgb(159,236,105)">vulnerability-management</text>
-<text transform="translate(1593,675)" font-size="23" style="fill:rgb(141,74,241)">vulnerability-assessment</text>
-<text transform="translate(1004,562)" font-size="23" style="fill:rgb(111,234,140)">http</text>
-<text transform="translate(330,1431) rotate(-90)" font-size="23" style="fill:rgb(37,253,234)">threatintel</text>
-<text transform="translate(1661,755)" font-size="22" style="fill:rgb(225,91,235)">android</text>
-<text transform="translate(209,581)" font-size="22" style="fill:rgb(243,213,135)">java</text>
-<text transform="translate(1509,1442)" font-size="22" style="fill:rgb(76,152,251)">edr-bypass</text>
-<text transform="translate(1911,1348) rotate(-90)" font-size="22" style="fill:rgb(153,115,251)">cve</text>
-<text transform="translate(1479,1863) rotate(-90)" font-size="22" style="fill:rgb(249,125,77)">cna</text>
-<text transform="translate(1019,281) rotate(-90)" font-size="22" style="fill:rgb(139,87,231)">antivirus-evasion</text>
-<text transform="translate(107,1311) rotate(-90)" font-size="22" style="fill:rgb(52,249,103)">react</text>
-<text transform="translate(1573,1668)" font-size="22" style="fill:rgb(88,252,134)">hacking-tools</text>
-<text transform="translate(1443,585)" font-size="22" style="fill:rgb(137,200,239)">openai</text>
-<text transform="translate(1318,533)" font-size="22" style="fill:rgb(238,98,195)">tools</text>
-<text transform="translate(431,914) rotate(-90)" font-size="22" style="fill:rgb(80,216,250)">reporting</text>
-<text transform="translate(437,1323)" font-size="22" style="fill:rgb(237,127,84)">kernel</text>
-<text transform="translate(1526,1337)" font-size="22" style="fill:rgb(220,84,244)">bypass-antivirus</text>
-<text transform="translate(590,1309)" font-size="22" style="fill:rgb(95,240,234)">gui</text>
-<text transform="translate(75,1201) rotate(-90)" font-size="22" style="fill:rgb(73,214,232)">vulnerability-detection</text>
-<text transform="translate(626,145)" font-size="22" style="fill:rgb(254,234,102)">encryption</text>
-<text transform="translate(1383,1120)" font-size="22" style="fill:rgb(241,60,195)">sysmon</text>
-<text transform="translate(1189,561) rotate(-90)" font-size="21" style="fill:rgb(247,110,198)">virtualization</text>
-<text transform="translate(1154,696)" font-size="21" style="fill:rgb(239,140,71)">productivity</text>
-<text transform="translate(1712,1217) rotate(-90)" font-size="21" style="fill:rgb(184,239,95)">detection-engineering</text>
-<text transform="translate(699,1625)" font-size="21" style="fill:rgb(237,115,113)">adversary-emulation</text>
-<text transform="translate(428,1625)" font-size="21" style="fill:rgb(47,221,234)">windows-internals</text>
-<text transform="translate(152,1199) rotate(-90)" font-size="21" style="fill:rgb(69,205,230)">vulnerability-scanner</text>
-<text transform="translate(427,1337) rotate(-90)" font-size="21" style="fill:rgb(46,226,240)">php</text>
-<text transform="translate(228,1332) rotate(-90)" font-size="21" style="fill:rgb(119,54,231)">shellcode-loader</text>
-<text transform="translate(1424,1064)" font-size="21" style="fill:rgb(134,54,234)">assembly</text>
-<text transform="translate(1540,541)" font-size="21" style="fill:rgb(91,161,250)">loader</text>
-<text transform="translate(867,278)" font-size="21" style="fill:rgb(252,249,66)">obfuscator</text>
-<text transform="translate(645,1912)" font-size="21" style="fill:rgb(181,243,137)">hardening</text>
-<text transform="translate(1420,406) rotate(-90)" font-size="21" style="fill:rgb(161,138,240)">reverse-proxy</text>
-<text transform="translate(1777,1000) rotate(-90)" font-size="21" style="fill:rgb(231,223,75)">dll-injection</text>
-<text transform="translate(895,750) rotate(-90)" font-size="21" style="fill:rgb(227,200,60)">cryptography</text>
-<text transform="translate(443,1419)" font-size="21" style="fill:rgb(95,203,233)">injection</text>
-<text transform="translate(400,1263) rotate(-90)" font-size="21" style="fill:rgb(169,244,107)">logs</text>
-<text transform="translate(267,1622) rotate(-90)" font-size="21" style="fill:rgb(205,57,249)">desktop</text>
-<text transform="translate(513,1131)" font-size="21" style="fill:rgb(173,130,245)">c-plus-plus</text>
-<text transform="translate(1940,743) rotate(-90)" font-size="21" style="fill:rgb(60,159,235)">slack</text>
-<text transform="translate(1333,239) rotate(-90)" font-size="21" style="fill:rgb(236,159,60)">scanning</text>
-<text transform="translate(577,1803)" font-size="21" style="fill:rgb(245,128,197)">machine-learning</text>
-<text transform="translate(676,1360)" font-size="21" style="fill:rgb(98,220,253)">analysis</text>
-<text transform="translate(1794,1327) rotate(-90)" font-size="21" style="fill:rgb(79,160,245)">information-gathering</text>
-<text transform="translate(1470,1752)" font-size="20" style="fill:rgb(107,234,220)">binary-analysis</text>
-<text transform="translate(565,1026) rotate(-90)" font-size="20" style="fill:rgb(243,247,118)">console</text>
-<text transform="translate(1795,1620) rotate(-90)" font-size="20" style="fill:rgb(240,124,108)">shellcode-injection</text>
-<text transform="translate(156,603)" font-size="20" style="fill:rgb(242,67,56)">uac-bypass</text>
-<text transform="translate(949,1047) rotate(-90)" font-size="20" style="fill:rgb(54,193,244)">testing</text>
-<text transform="translate(946,746)" font-size="20" style="fill:rgb(236,132,246)">ruby</text>
-<text transform="translate(425,1523)" font-size="20" style="fill:rgb(96,252,220)">bloodhound</text>
-<text transform="translate(1544,898)" font-size="20" style="fill:rgb(83,247,134)">infrastructure</text>
-<text transform="translate(1177,138)" font-size="20" style="fill:rgb(93,243,229)">payloads</text>
-<text transform="translate(1314,1058) rotate(-90)" font-size="20" style="fill:rgb(43,248,99)">aggressor-scripts</text>
-<text transform="translate(1390,1246)" font-size="20" style="fill:rgb(29,123,251)">research</text>
-<text transform="translate(143,1433)" font-size="20" style="fill:rgb(61,212,238)">development</text>
-<text transform="translate(1437,182)" font-size="20" style="fill:rgb(118,215,239)">wsl</text>
-<text transform="translate(1082,938)" font-size="20" style="fill:rgb(57,172,252)">fuzzing</text>
-<text transform="translate(213,674)" font-size="20" style="fill:rgb(131,239,248)">cyber</text>
-<text transform="translate(711,1950)" font-size="20" style="fill:rgb(230,225,81)">elasticsearch</text>
-<text transform="translate(1360,1602)" font-size="20" style="fill:rgb(128,253,220)">blue-team</text>
-<text transform="translate(769,1131)" font-size="19" style="fill:rgb(108,202,237)">agentic-ai</text>
-<text transform="translate(1000,569) rotate(-90)" font-size="19" style="fill:rgb(243,108,205)">electron</text>
-<text transform="translate(843,1244)" font-size="19" style="fill:rgb(61,192,243)">ethical-hacking</text>
-<text transform="translate(928,240)" font-size="19" style="fill:rgb(91,249,211)">rce</text>
-<text transform="translate(992,94) rotate(-90)" font-size="19" style="fill:rgb(249,202,58)">amsi</text>
-<text transform="translate(1395,1528)" font-size="19" style="fill:rgb(119,241,216)">chatgpt</text>
-<text transform="translate(624,715) rotate(-90)" font-size="19" style="fill:rgb(244,66,75)">orchestration</text>
-<text transform="translate(761,110)" font-size="19" style="fill:rgb(210,53,242)">collaboration</text>
-<text transform="translate(1062,749)" font-size="18" style="fill:rgb(115,243,152)">artificial-intelligence</text>
-<text transform="translate(1806,585) rotate(-90)" font-size="18" style="fill:rgb(137,242,182)">redirector</text>
-<text transform="translate(1972,957) rotate(-90)" font-size="18" style="fill:rgb(122,237,210)">sqlite</text>
-<text transform="translate(410,1223)" font-size="18" style="fill:rgb(244,129,206)">remote-desktop</text>
-<text transform="translate(1390,1226)" font-size="18" style="fill:rgb(225,109,237)">data-analysis</text>
-<text transform="translate(1047,513)" font-size="18" style="fill:rgb(244,134,144)">packer</text>
-<text transform="translate(1996,1134) rotate(-90)" font-size="18" style="fill:rgb(244,150,81)">adversary-simulation</text>
-<text transform="translate(644,742) rotate(-90)" font-size="18" style="fill:rgb(43,241,251)">mysql</text>
-<text transform="translate(1017,768) rotate(-90)" font-size="18" style="fill:rgb(241,188,118)">postgresql</text>
-<text transform="translate(966,1816)" font-size="18" style="fill:rgb(154,94,251)">pe</text>
-<text transform="translate(267,915)" font-size="18" style="fill:rgb(225,80,238)">file-sharing</text>
-<text transform="translate(1230,1531)" font-size="18" style="fill:rgb(244,85,176)">mitm</text>
-<text transform="translate(1617,1125) rotate(-90)" font-size="18" style="fill:rgb(128,91,253)">audit</text>
-<text transform="translate(1459,845)" font-size="18" style="fill:rgb(234,230,90)">data-exfiltration</text>
-<text transform="translate(381,1118) rotate(-90)" font-size="18" style="fill:rgb(211,58,232)">pcap</text>
-<text transform="translate(1455,607)" font-size="18" style="fill:rgb(121,249,35)">flask</text>
-<text transform="translate(1041,1053) rotate(-90)" font-size="18" style="fill:rgb(167,237,86)">c-sharp</text>
-<text transform="translate(1323,1120)" font-size="18" style="fill:rgb(121,239,221)">rat</text>
-<text transform="translate(1702,695)" font-size="17" style="fill:rgb(247,135,72)">claude-code</text>
-<text transform="translate(1242,674) rotate(-90)" font-size="17" style="fill:rgb(54,191,240)">purple-team</text>
-<text transform="translate(704,545) rotate(-90)" font-size="17" style="fill:rgb(175,252,95)">threat-detection</text>
-<text transform="translate(1759,602)" font-size="17" style="fill:rgb(111,204,238)">knowledge-base</text>
-<text transform="translate(1315,1850) rotate(-90)" font-size="17" style="fill:rgb(137,214,243)">rag</text>
-<text transform="translate(755,484) rotate(-90)" font-size="17" style="fill:rgb(88,239,220)">appsec</text>
-<text transform="translate(1230,1802)" font-size="17" style="fill:rgb(53,238,222)">ldap</text>
-<text transform="translate(985,1419)" font-size="17" style="fill:rgb(138,243,175)">redteam-infrastructure</text>
-<text transform="translate(1887,655)" font-size="17" style="fill:rgb(208,30,251)">hack</text>
-<text transform="translate(1025,69)" font-size="17" style="fill:rgb(250,122,193)">hashcat</text>
-<text transform="translate(1457,1883) rotate(-90)" font-size="17" style="fill:rgb(139,249,54)">docker-compose</text>
-<text transform="translate(1259,491) rotate(-90)" font-size="17" style="fill:rgb(248,240,95)">debugger</text>
-<text transform="translate(257,565) rotate(-90)" font-size="17" style="fill:rgb(237,112,187)">infosectools</text>
-<text transform="translate(486,1800)" font-size="17" style="fill:rgb(240,163,105)">json</text>
-<text transform="translate(371,1744)" font-size="17" style="fill:rgb(83,225,234)">library</text>
+<text transform="translate(334,1351)" font-size="118" style="fill:rgb(223,81,242)">hacking</text>
+<text transform="translate(862,852)" font-size="118" style="fill:rgb(124,249,31)">security-tools</text>
+<text transform="translate(944,1463)" font-size="115" style="fill:rgb(235,73,184)">cybersecurity</text>
+<text transform="translate(836,1944) rotate(-90)" font-size="108" style="fill:rgb(79,239,117)">linux</text>
+<text transform="translate(854,1723)" font-size="106" style="fill:rgb(112,250,161)">red-team</text>
+<text transform="translate(533,871) rotate(-90)" font-size="105" style="fill:rgb(135,196,239)">powershell</text>
+<text transform="translate(1176,1289)" font-size="104" style="fill:rgb(159,252,91)">golang</text>
+<text transform="translate(110,1185)" font-size="97" style="fill:rgb(94,42,245)">penetration-testing</text>
+<text transform="translate(692,620) rotate(-90)" font-size="97" style="fill:rgb(167,252,115)">malware</text>
+<text transform="translate(1332,699) rotate(-90)" font-size="95" style="fill:rgb(103,241,211)">docker</text>
+<text transform="translate(1478,735)" font-size="93" style="fill:rgb(99,248,144)">infosec</text>
+<text transform="translate(1574,648) rotate(-90)" font-size="87" style="fill:rgb(220,104,237)">pentest</text>
+<text transform="translate(1526,1590)" font-size="86" style="fill:rgb(238,89,197)">rust</text>
+<text transform="translate(1061,1837)" font-size="85" style="fill:rgb(216,65,237)">go</text>
+<text transform="translate(421,929)" font-size="78" style="fill:rgb(235,48,60)">malware-analysis</text>
+<text transform="translate(990,1920) rotate(-90)" font-size="77" style="fill:rgb(199,247,126)">cli</text>
+<text transform="translate(338,1247)" font-size="76" style="fill:rgb(242,104,202)">cobalt-strike</text>
+<text transform="translate(852,1363)" font-size="68" style="fill:rgb(206,71,235)">reverse-engineering</text>
+<text transform="translate(623,749)" font-size="68" style="fill:rgb(112,177,244)">bugbounty</text>
+<text transform="translate(1840,1156) rotate(-90)" font-size="67" style="fill:rgb(111,47,254)">osint</text>
+<text transform="translate(914,1971)" font-size="66" style="fill:rgb(105,179,252)">python3</text>
+<text transform="translate(1420,938)" font-size="65" style="fill:rgb(244,205,117)">threat-hunting</text>
+<text transform="translate(1232,510) rotate(-90)" font-size="64" style="fill:rgb(243,142,97)">redteaming</text>
+<text transform="translate(818,613) rotate(-90)" font-size="64" style="fill:rgb(172,237,130)">redteam-tools</text>
+<text transform="translate(378,1681)" font-size="62" style="fill:rgb(250,120,219)">shellcode</text>
+<text transform="translate(449,771) rotate(-90)" font-size="62" style="fill:rgb(201,76,233)">kubernetes</text>
+<text transform="translate(1078,1514)" font-size="61" style="fill:rgb(242,140,127)">offensive-security</text>
+<text transform="translate(181,721)" font-size="61" style="fill:rgb(97,157,235)">ai</text>
+<text transform="translate(1158,415) rotate(-90)" font-size="61" style="fill:rgb(215,98,246)">csharp</text>
+<text transform="translate(936,671) rotate(-90)" font-size="59" style="fill:rgb(253,177,43)">active-directory</text>
+<text transform="translate(679,819)" font-size="59" style="fill:rgb(97,156,244)">c2</text>
+<text transform="translate(1636,1267)" font-size="58" style="fill:rgb(252,176,118)">terminal</text>
+<text transform="translate(488,1777)" font-size="57" style="fill:rgb(163,243,61)">devops</text>
+<text transform="translate(1783,570) rotate(-90)" font-size="57" style="fill:rgb(234,128,96)">dfir</text>
+<text transform="translate(1470,520) rotate(-90)" font-size="56" style="fill:rgb(52,134,240)">self-hosted</text>
+<text transform="translate(48,1028)" font-size="55" style="fill:rgb(87,179,246)">red-teaming</text>
+<text transform="translate(367,1521) rotate(-90)" font-size="54" style="fill:rgb(246,249,108)">llm</text>
+<text transform="translate(146,1402)" font-size="54" style="fill:rgb(249,132,215)">enumeration</text>
+<text transform="translate(207,941) rotate(-90)" font-size="54" style="fill:rgb(88,198,237)">dotnet</text>
+<text transform="translate(1404,665) rotate(-90)" font-size="54" style="fill:rgb(238,142,101)">pentest-tool</text>
+<text transform="translate(1210,1875)" font-size="53" style="fill:rgb(236,212,116)">evasion</text>
+<text transform="translate(1175,1798)" font-size="53" style="fill:rgb(238,176,129)">hacking-tool</text>
+<text transform="translate(1178,753)" font-size="53" style="fill:rgb(244,222,85)">shell</text>
+<text transform="translate(1440,1622)" font-size="52" style="fill:rgb(243,95,178)">open-source</text>
+<text transform="translate(1361,1687)" font-size="52" style="fill:rgb(68,192,231)">mitre-attack</text>
+<text transform="translate(1637,1325)" font-size="52" style="fill:rgb(70,251,215)">automation</text>
+<text transform="translate(1305,1198)" font-size="52" style="fill:rgb(240,144,140)">malware-research</text>
+<text transform="translate(584,464) rotate(-90)" font-size="52" style="fill:rgb(123,238,225)">scanner</text>
+<text transform="translate(1728,616)" font-size="51" style="fill:rgb(241,216,84)">macos</text>
+<text transform="translate(861,621) rotate(-90)" font-size="51" style="fill:rgb(185,238,130)">incident-response</text>
+<text transform="translate(73,980)" font-size="51" style="fill:rgb(101,187,245)">awesome</text>
+<text transform="translate(1659,660) rotate(-90)" font-size="51" style="fill:rgb(252,137,122)">monitoring</text>
+<text transform="translate(757,678) rotate(-90)" font-size="50" style="fill:rgb(251,189,77)">threat-intelligence</text>
+<text transform="translate(1265,1614)" font-size="50" style="fill:rgb(237,43,58)">azure</text>
+<text transform="translate(346,1727)" font-size="50" style="fill:rgb(101,232,249)">awesome-list</text>
+<text transform="translate(1003,305) rotate(-90)" font-size="50" style="fill:rgb(93,159,236)">blueteam</text>
+<text transform="translate(1712,654) rotate(-90)" font-size="49" style="fill:rgb(240,245,94)">containers</text>
+<text transform="translate(191,1315) rotate(-90)" font-size="49" style="fill:rgb(240,45,184)">aws</text>
+<text transform="translate(328,1123) rotate(-90)" font-size="49" style="fill:rgb(138,197,239)">cpp</text>
+<text transform="translate(1177,1563)" font-size="49" style="fill:rgb(251,157,36)">obfuscation</text>
+<text transform="translate(1234,219)" font-size="48" style="fill:rgb(129,241,212)">network</text>
+<text transform="translate(995,1912)" font-size="42" style="fill:rgb(88,43,245)">post-exploitation</text>
+<text transform="translate(1387,1739)" font-size="42" style="fill:rgb(170,134,241)">javascript</text>
+<text transform="translate(598,837) rotate(-90)" font-size="42" style="fill:rgb(233,74,187)">reconnaissance</text>
+<text transform="translate(1966,1262) rotate(-90)" font-size="41" style="fill:rgb(209,63,248)">command-line</text>
+<text transform="translate(901,1778)" font-size="41" style="fill:rgb(245,129,97)">cloud</text>
+<text transform="translate(1832,566) rotate(-90)" font-size="41" style="fill:rgb(235,105,66)">bash</text>
+<text transform="translate(1225,1152)" font-size="40" style="fill:rgb(126,243,176)">cobaltstrike</text>
+<text transform="translate(505,1387)" font-size="39" style="fill:rgb(239,189,96)">edr-evasion</text>
+<text transform="translate(1929,1185) rotate(-90)" font-size="39" style="fill:rgb(223,102,246)">terraform</text>
+<text transform="translate(544,200)" font-size="39" style="fill:rgb(212,127,242)">exploit</text>
+<text transform="translate(1670,988)" font-size="39" style="fill:rgb(235,129,60)">nmap</text>
+<text transform="translate(124,872) rotate(-90)" font-size="39" style="fill:rgb(245,239,55)">ssh</text>
+<text transform="translate(925,1290)" font-size="39" style="fill:rgb(152,252,53)">windows-10</text>
+<text transform="translate(973,461) rotate(-90)" font-size="39" style="fill:rgb(238,85,100)">dns</text>
+<text transform="translate(101,1347)" font-size="38" style="fill:rgb(254,39,47)">ai-agents</text>
+<text transform="translate(1171,783) rotate(-90)" font-size="38" style="fill:rgb(242,201,94)">security-audit</text>
+<text transform="translate(74,1064)" font-size="37" style="fill:rgb(249,127,138)">typescript</text>
+<text transform="translate(1640,1359)" font-size="37" style="fill:rgb(247,205,118)">vulnerability</text>
+<text transform="translate(1255,574) rotate(-90)" font-size="37" style="fill:rgb(237,170,47)">recon</text>
+<text transform="translate(512,1823)" font-size="36" style="fill:rgb(235,82,66)">exploitation</text>
+<text transform="translate(329,1604) rotate(-90)" font-size="36" style="fill:rgb(252,135,85)">bof</text>
+<text transform="translate(392,751) rotate(-90)" font-size="36" style="fill:rgb(175,132,242)">privilege-escalation</text>
+<text transform="translate(690,882)" font-size="35" style="fill:rgb(252,221,110)">framework</text>
+<text transform="translate(1605,615) rotate(-90)" font-size="35" style="fill:rgb(251,123,133)">pentesting-tools</text>
+<text transform="translate(1918,845) rotate(-90)" font-size="35" style="fill:rgb(116,251,238)">phishing</text>
+<text transform="translate(1758,1095) rotate(-90)" font-size="35" style="fill:rgb(186,242,109)">c</text>
+<text transform="translate(1446,885)" font-size="35" style="fill:rgb(250,69,52)">ansible</text>
+<text transform="translate(1502,489) rotate(-90)" font-size="35" style="fill:rgb(111,234,252)">static-analysis</text>
+<text transform="translate(75,1107)" font-size="34" style="fill:rgb(237,202,62)">privacy</text>
+<text transform="translate(1347,760)" font-size="31" style="fill:rgb(245,144,62)">malware-development</text>
+<text transform="translate(626,458) rotate(-90)" font-size="31" style="fill:rgb(123,243,228)">markdown</text>
+<text transform="translate(565,1884)" font-size="31" style="fill:rgb(241,137,147)">devsecops</text>
+<text transform="translate(1418,857)" font-size="31" style="fill:rgb(186,241,100)">siem</text>
+<text transform="translate(889,1315)" font-size="31" style="fill:rgb(140,240,172)">cross-platform</text>
+<text transform="translate(1155,1653)" font-size="31" style="fill:rgb(95,45,239)">detection</text>
+<text transform="translate(1113,454)" font-size="31" style="fill:rgb(86,151,248)">tool</text>
+<text transform="translate(871,1989) rotate(-90)" font-size="31" style="fill:rgb(240,60,170)">networking</text>
+<text transform="translate(1603,1132)" font-size="30" style="fill:rgb(238,96,248)">forensics</text>
+<text transform="translate(260,1600) rotate(-90)" font-size="30" style="fill:rgb(237,136,73)">av-evasion</text>
+<text transform="translate(1273,169)" font-size="30" style="fill:rgb(105,246,216)">backdoor</text>
+<text transform="translate(1594,878)" font-size="30" style="fill:rgb(249,237,126)">vulnerability-scanners</text>
+<text transform="translate(953,1249)" font-size="30" style="fill:rgb(243,189,67)">bypass</text>
+<text transform="translate(1357,258)" font-size="29" style="fill:rgb(249,52,61)">mcp</text>
+<text transform="translate(1889,1168) rotate(-90)" font-size="29" style="fill:rgb(143,85,242)">bug-bounty</text>
+<text transform="translate(704,1410)" font-size="29" style="fill:rgb(254,242,107)">reverse-shell</text>
+<text transform="translate(266,547) rotate(-90)" font-size="29" style="fill:rgb(241,47,192)">proxy</text>
+<text transform="translate(1783,772)" font-size="28" style="fill:rgb(223,36,253)">agent</text>
+<text transform="translate(1023,560)" font-size="28" style="fill:rgb(234,227,69)">yara</text>
+<text transform="translate(162,746)" font-size="28" style="fill:rgb(248,132,144)">beacon</text>
+<text transform="translate(1029,1747)" font-size="28" style="fill:rgb(247,163,123)">security-automation</text>
+<text transform="translate(202,1306)" font-size="28" style="fill:rgb(238,92,182)">firewall</text>
+<text transform="translate(1029,1640)" font-size="28" style="fill:rgb(236,118,252)">web</text>
+<text transform="translate(972,563) rotate(-90)" font-size="28" style="fill:rgb(249,131,52)">rdp</text>
+<text transform="translate(232,1573) rotate(-90)" font-size="28" style="fill:rgb(233,51,172)">windows-11</text>
+<text transform="translate(1374,1223)" font-size="28" style="fill:rgb(248,157,113)">security-scanner</text>
+<text transform="translate(631,773)" font-size="28" style="fill:rgb(124,185,253)">edr</text>
+<text transform="translate(336,1681) rotate(-90)" font-size="28" style="fill:rgb(174,126,245)">api</text>
+<text transform="translate(57,916)" font-size="28" style="fill:rgb(45,151,251)">attack</text>
+<text transform="translate(1338,1393)" font-size="28" style="fill:rgb(59,225,245)">vulnerabilities</text>
+<text transform="translate(1385,1835)" font-size="28" style="fill:rgb(64,153,240)">purpleteam</text>
+<text transform="translate(1357,715) rotate(-90)" font-size="27" style="fill:rgb(237,70,190)">developer-tools</text>
+<text transform="translate(408,1628)" font-size="24" style="fill:rgb(57,166,238)">penetration-testing-tools</text>
+<text transform="translate(1308,1010) rotate(-90)" font-size="24" style="fill:rgb(238,184,48)">owasp</text>
+<text transform="translate(1861,1210) rotate(-90)" font-size="24" style="fill:rgb(36,145,250)">password</text>
+<text transform="translate(1113,873)" font-size="24" style="fill:rgb(91,248,237)">cheatsheet</text>
+<text transform="translate(1126,112)" font-size="24" style="fill:rgb(103,44,236)">nodejs</text>
+<text transform="translate(203,1268)" font-size="24" style="fill:rgb(132,245,236)">microsoft</text>
+<text transform="translate(606,855)" font-size="24" style="fill:rgb(253,108,196)">dll</text>
+<text transform="translate(1004,1524)" font-size="24" style="fill:rgb(92,218,232)">ctf</text>
+<text transform="translate(782,1969)" font-size="24" style="fill:rgb(112,249,163)">oscp</text>
+<text transform="translate(1601,1101)" font-size="24" style="fill:rgb(133,216,247)">syscalls</text>
+<text transform="translate(1695,675)" font-size="24" style="fill:rgb(111,236,218)">payload</text>
+<text transform="translate(1315,285)" font-size="23" style="fill:rgb(94,233,198)">tui</text>
+<text transform="translate(1433,714) rotate(-90)" font-size="23" style="fill:rgb(87,239,208)">kali-linux</text>
+<text transform="translate(1053,1873)" font-size="23" style="fill:rgb(132,245,220)">metasploit</text>
+<text transform="translate(1042,1207)" font-size="23" style="fill:rgb(236,158,120)">agents</text>
+<text transform="translate(395,1522)" font-size="23" style="fill:rgb(33,253,92)">network-security</text>
+<text transform="translate(365,1423)" font-size="23" style="fill:rgb(241,142,135)">red-team-tools</text>
+<text transform="translate(210,1228)" font-size="23" style="fill:rgb(241,68,63)">android</text>
+<text transform="translate(860,780)" font-size="23" style="fill:rgb(247,122,55)">malware-detection</text>
+<text transform="translate(341,949)" font-size="23" style="fill:rgb(92,249,132)">command-and-control</text>
+<text transform="translate(1685,1052)" font-size="23" style="fill:rgb(236,130,60)">kvm</text>
+<text transform="translate(1182,1839)" font-size="23" style="fill:rgb(105,65,247)">antivirus</text>
+<text transform="translate(683,1273)" font-size="23" style="fill:rgb(116,236,213)">powershell-module</text>
+<text transform="translate(1685,358) rotate(-90)" font-size="23" style="fill:rgb(247,58,169)">git</text>
+<text transform="translate(1500,1642)" font-size="23" style="fill:rgb(159,236,105)">information-security</text>
+<text transform="translate(883,615) rotate(-90)" font-size="23" style="fill:rgb(141,74,241)">vulnerability-management</text>
+<text transform="translate(555,813) rotate(-90)" font-size="23" style="fill:rgb(111,234,140)">vulnerability-assessment</text>
+<text transform="translate(1727,429)" font-size="23" style="fill:rgb(37,253,234)">http</text>
+<text transform="translate(1270,442) rotate(-90)" font-size="23" style="fill:rgb(225,91,235)">threatintel</text>
+<text transform="translate(236,804) rotate(-90)" font-size="22" style="fill:rgb(243,213,135)">java</text>
+<text transform="translate(1626,1152)" font-size="22" style="fill:rgb(76,152,251)">edr-bypass</text>
+<text transform="translate(320,1456) rotate(-90)" font-size="22" style="fill:rgb(153,115,251)">cve</text>
+<text transform="translate(933,1791)" font-size="22" style="fill:rgb(249,125,77)">cna</text>
+<text transform="translate(958,366) rotate(-90)" font-size="22" style="fill:rgb(139,87,231)">antivirus-evasion</text>
+<text transform="translate(882,1046) rotate(-90)" font-size="22" style="fill:rgb(52,249,103)">react</text>
+<text transform="translate(837,1653)" font-size="22" style="fill:rgb(88,252,134)">hacking-tools</text>
+<text transform="translate(198,563)" font-size="22" style="fill:rgb(137,200,239)">openai</text>
+<text transform="translate(1295,357)" font-size="22" style="fill:rgb(238,98,195)">tools</text>
+<text transform="translate(191,657) rotate(-90)" font-size="22" style="fill:rgb(80,216,250)">reporting</text>
+<text transform="translate(710,837)" font-size="22" style="fill:rgb(237,127,84)">kernel</text>
+<text transform="translate(1455,736) rotate(-90)" font-size="22" style="fill:rgb(220,84,244)">bypass-antivirus</text>
+<text transform="translate(236,912) rotate(-90)" font-size="22" style="fill:rgb(95,240,234)">gui</text>
+<text transform="translate(1134,762) rotate(-90)" font-size="22" style="fill:rgb(73,214,232)">vulnerability-detection</text>
+<text transform="translate(995,575) rotate(-90)" font-size="22" style="fill:rgb(254,234,102)">encryption</text>
+<text transform="translate(889,1619)" font-size="22" style="fill:rgb(241,60,195)">sysmon</text>
+<text transform="translate(1427,471) rotate(-90)" font-size="21" style="fill:rgb(247,110,198)">virtualization</text>
+<text transform="translate(478,235)" font-size="21" style="fill:rgb(239,140,71)">productivity</text>
+<text transform="translate(618,815) rotate(-90)" font-size="21" style="fill:rgb(184,239,95)">detection-engineering</text>
+<text transform="translate(497,1848)" font-size="21" style="fill:rgb(237,115,113)">adversary-emulation</text>
+<text transform="translate(1181,892)" font-size="21" style="fill:rgb(47,221,234)">windows-internals</text>
+<text transform="translate(740,687)" font-size="21" style="fill:rgb(69,205,230)">vulnerability-scanner</text>
+<text transform="translate(156,676)" font-size="21" style="fill:rgb(46,226,240)">php</text>
+<text transform="translate(1256,1580)" font-size="21" style="fill:rgb(119,54,231)">shellcode-loader</text>
+<text transform="translate(1031,1766)" font-size="21" style="fill:rgb(134,54,234)">assembly</text>
+<text transform="translate(426,261)" font-size="21" style="fill:rgb(91,161,250)">loader</text>
+<text transform="translate(876,1382)" font-size="21" style="fill:rgb(252,249,66)">obfuscator</text>
+<text transform="translate(713,392) rotate(-90)" font-size="21" style="fill:rgb(181,243,137)">hardening</text>
+<text transform="translate(463,806) rotate(-90)" font-size="21" style="fill:rgb(161,138,240)">reverse-proxy</text>
+<text transform="translate(366,1691) rotate(-90)" font-size="21" style="fill:rgb(231,223,75)">dll-injection</text>
+<text transform="translate(1108,1390)" font-size="21" style="fill:rgb(227,200,60)">cryptography</text>
+<text transform="translate(1228,704) rotate(-90)" font-size="21" style="fill:rgb(95,203,233)">injection</text>
+<text transform="translate(100,799) rotate(-90)" font-size="21" style="fill:rgb(169,244,107)">logs</text>
+<text transform="translate(268,841) rotate(-90)" font-size="21" style="fill:rgb(205,57,249)">desktop</text>
+<text transform="translate(1178,368) rotate(-90)" font-size="21" style="fill:rgb(173,130,245)">c-plus-plus</text>
+<text transform="translate(1109,1077)" font-size="21" style="fill:rgb(60,159,235)">slack</text>
+<text transform="translate(1368,1115) rotate(-90)" font-size="21" style="fill:rgb(236,159,60)">scanning</text>
+<text transform="translate(894,1941) rotate(-90)" font-size="21" style="fill:rgb(245,128,197)">machine-learning</text>
+<text transform="translate(674,882) rotate(-90)" font-size="21" style="fill:rgb(98,220,253)">analysis</text>
+<text transform="translate(147,888) rotate(-90)" font-size="21" style="fill:rgb(79,160,245)">information-gathering</text>
+<text transform="translate(1275,108)" font-size="20" style="fill:rgb(107,234,220)">appsec</text>
+<text transform="translate(1674,661) rotate(-90)" font-size="20" style="fill:rgb(243,247,118)">rce</text>
+<text transform="translate(373,1274)" font-size="20" style="fill:rgb(240,124,108)">binary-analysis</text>
+<text transform="translate(974,2001)" font-size="20" style="fill:rgb(242,67,56)">console</text>
+<text transform="translate(1987,1125) rotate(-90)" font-size="20" style="fill:rgb(54,193,244)">shellcode-injection</text>
+<text transform="translate(1775,636)" font-size="20" style="fill:rgb(236,132,246)">uac-bypass</text>
+<text transform="translate(370,822)" font-size="20" style="fill:rgb(96,252,220)">testing</text>
+<text transform="translate(859,848) rotate(-90)" font-size="20" style="fill:rgb(83,247,134)">ruby</text>
+<text transform="translate(1476,1531)" font-size="20" style="fill:rgb(93,243,229)">bloodhound</text>
+<text transform="translate(1413,1756)" font-size="20" style="fill:rgb(43,248,99)">infrastructure</text>
+<text transform="translate(1065,76)" font-size="20" style="fill:rgb(29,123,251)">payloads</text>
+<text transform="translate(764,97)" font-size="20" style="fill:rgb(61,212,238)">aggressor-scripts</text>
+<text transform="translate(1209,1959)" font-size="20" style="fill:rgb(118,215,239)">research</text>
+<text transform="translate(710,557) rotate(-90)" font-size="20" style="fill:rgb(57,172,252)">development</text>
+<text transform="translate(1578,1310)" font-size="20" style="fill:rgb(131,239,248)">wsl</text>
+<text transform="translate(1430,1041)" font-size="20" style="fill:rgb(230,225,81)">fuzzing</text>
+<text transform="translate(206,1200)" font-size="20" style="fill:rgb(128,253,220)">cyber</text>
+<text transform="translate(1227,1933)" font-size="20" style="fill:rgb(108,202,237)">elasticsearch</text>
+<text transform="translate(885,948)" font-size="20" style="fill:rgb(243,108,205)">blue-team</text>
+<text transform="translate(1093,1123)" font-size="19" style="fill:rgb(61,192,243)">agentic-ai</text>
+<text transform="translate(1233,1307)" font-size="19" style="fill:rgb(91,249,211)">claude-code</text>
+<text transform="translate(1186,718) rotate(-90)" font-size="19" style="fill:rgb(249,202,58)">electron</text>
+<text transform="translate(1342,779)" font-size="19" style="fill:rgb(119,241,216)">ethical-hacking</text>
+<text transform="translate(257,898) rotate(-90)" font-size="19" style="fill:rgb(244,66,75)">amsi</text>
+<text transform="translate(1517,646) rotate(-90)" font-size="19" style="fill:rgb(210,53,242)">chatgpt</text>
+<text transform="translate(717,1079) rotate(-90)" font-size="19" style="fill:rgb(115,243,152)">orchestration</text>
+<text transform="translate(1768,1386)" font-size="19" style="fill:rgb(137,242,182)">collaboration</text>
+<text transform="translate(1019,1225)" font-size="16" style="fill:rgb(122,237,210)">artificial-intelligence</text>
+<text transform="translate(1726,632) rotate(-90)" font-size="16" style="fill:rgb(244,129,206)">redirector</text>
+<text transform="translate(925,1481)" font-size="16" style="fill:rgb(225,109,237)">sqlite</text>
+<text transform="translate(1250,714) rotate(-90)" font-size="16" style="fill:rgb(244,134,144)">remote-desktop</text>
+<text transform="translate(1024,1071) rotate(-90)" font-size="16" style="fill:rgb(244,150,81)">data-analysis</text>
+<text transform="translate(962,56)" font-size="16" style="fill:rgb(43,241,251)">packer</text>
+<text transform="translate(1046,946)" font-size="16" style="fill:rgb(241,188,118)">adversary-simulation</text>
+<text transform="translate(1740,1533)" font-size="16" style="fill:rgb(154,94,251)">mysql</text>
+<text transform="translate(410,928) rotate(-90)" font-size="16" style="fill:rgb(225,80,238)">postgresql</text>
+<text transform="translate(276,1565)" font-size="16" style="fill:rgb(244,85,176)">pe</text>
+<text transform="translate(151,1307) rotate(-90)" font-size="16" style="fill:rgb(128,91,253)">file-sharing</text>
+<text transform="translate(1714,755)" font-size="16" style="fill:rgb(234,230,90)">mitm</text>
+<text transform="translate(1404,722) rotate(-90)" font-size="16" style="fill:rgb(211,58,232)">audit</text>
+<text transform="translate(670,1528)" font-size="16" style="fill:rgb(121,249,35)">data-exfiltration</text>
+<text transform="translate(598,437) rotate(-90)" font-size="16" style="fill:rgb(167,237,86)">pcap</text>
+<text transform="translate(1797,1617) rotate(-90)" font-size="16" style="fill:rgb(121,239,221)">flask</text>
+<text transform="translate(242,934)" font-size="16" style="fill:rgb(247,135,72)">c-sharp</text>
+<text transform="translate(973,660)" font-size="16" style="fill:rgb(54,191,240)">rat</text>
+<text transform="translate(1252,141)" font-size="15" style="fill:rgb(175,252,95)">security-research</text>
+<text transform="translate(1277,1529)" font-size="15" style="fill:rgb(111,204,238)">web-security</text>
+<text transform="translate(432,389) rotate(-90)" font-size="15" style="fill:rgb(137,214,243)">purple-team</text>
+<text transform="translate(1176,1818)" font-size="15" style="fill:rgb(88,239,220)">threat-detection</text>
+<text transform="translate(1619,1069)" font-size="15" style="fill:rgb(53,238,222)">knowledge-base</text>
+<text transform="translate(794,771)" font-size="15" style="fill:rgb(138,243,175)">rag</text>
+<text transform="translate(1847,1421)" font-size="15" style="fill:rgb(208,30,251)">ldap</text>
+<text transform="translate(1723,956)" font-size="15" style="fill:rgb(250,122,193)">redteam-infrastructure</text>
+<text transform="translate(1781,809) rotate(-90)" font-size="15" style="fill:rgb(139,249,54)">hack</text>
+<text transform="translate(1033,1785)" font-size="15" style="fill:rgb(248,240,95)">hashcat</text>
+<text transform="translate(1629,1016)" font-size="15" style="fill:rgb(237,112,187)">docker-compose</text>
+<text transform="translate(1422,548) rotate(-90)" font-size="15" style="fill:rgb(240,163,105)">debugger</text>
+<text transform="translate(643,1914)" font-size="15" style="fill:rgb(83,225,234)">infosectools</text>
 </svg>
